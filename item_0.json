@@ -1,0 +1,15 @@
+{
+  "name": "Test NFT #1",
+  "description": "Testnet NFT number 1 for TON",
+  "image": "https://cdn.textstudio.com/output/sample/normal/3/9/3/5/just-logo-73-5393.png",
+  "attributes": [
+    {
+      "trait_type": "Index",
+      "value": "0"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}

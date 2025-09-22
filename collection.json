@@ -1,0 +1,8 @@
+{
+  "name": "My Testnet Collection",
+  "description": "This is a test collection for demonstrating NFT deployment on the TON testnet.",
+  "image": "https://cdn.textstudio.com/output/sample/normal/3/9/3/5/just-logo-73-5393.png",
+  "external_link": "https://ton.org",
+  "seller_fee_basis_points": 500,
+  "fee_recipient": "EQCjk1hh952vWaE9bRguFkAhDAL5jj3xj9p0uPWrFBq_GEMS"
+}
